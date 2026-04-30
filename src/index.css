@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #020617;
+    color: #f8fafc;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+  }
+}
+
+@layer utilities {
+  .neon-border-cyan {
+    box-shadow: 0 0 15px rgba(34,211,238,0.4), inset 0 0 5px rgba(34,211,238,0.2);
+    border: 1px solid rgba(34,211,238,0.6);
+  }
+  .neon-border-fuchsia {
+    box-shadow: 0 0 15px rgba(232,121,249,0.4);
+    border: 1px solid rgba(232,121,249,0.6);
+  }
+  .neon-text-cyan {
+    text-shadow: 0 0 10px rgba(34,211,238,0.8);
+  }
+  .neon-text-lime {
+    text-shadow: 0 0 10px rgba(163,230,53,0.8);
+  }
+  .glass {
+    background: rgba(15,23,42,0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.1);
+  }
+  .snake-head {
+    background: #a3e635;
+    box-shadow: 0 0 10px #a3e635;
+  }
+  .snake-body {
+    background: rgba(163,230,53,0.6);
+  }
+  .food {
+    background: #ef4444;
+    box-shadow: 0 0 15px #ef4444;
+    border-radius: 50%;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake & Synth",
+  "description": "A dark neon-styled app that combines a classic Snake game with a background music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
